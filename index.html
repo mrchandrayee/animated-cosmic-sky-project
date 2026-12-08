@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animated Cosmic Sky</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero"><h1>ANIMATED COSMIC SKY</h1><p>HTML | CSS</p></header>
+
+  <section class="laptop-wrap" aria-label="Animated cosmic sky preview">
+    <div class="laptop">
+      <div class="screen">
+        <div class="cosmic-sky" aria-hidden="true">
+          <div class="sky-flow"></div>
+        </div>
+      </div>
+      <div class="hinge"></div>
+      <div class="base"><span></span></div>
+    </div>
+  </section>
+
+  <section class="code-grid" aria-label="Readable source snippets from the video">
+    <div class="code-window html-window">
+      <div class="window-head"><i></i><i></i><i></i></div>
+      <pre><code>&lt;div class="cosmic-sky"&gt;
+  &lt;div class="sky-flow"&gt;&lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-window main-css">
+      <div class="window-head"><i></i><i></i><i></i></div>
+      <pre><code><em>.cosmic-sky::before</em> {
+  background-image:
+    radial-gradient(circle,
+      rgba(255,255,255,.9) 1px,
+      transparent 1.5px),
+    radial-gradient(circle,
+      rgba(255,255,255,.5) 1px,
+      transparent 1.5px);
+
+  animation:
+    starTwinkle 6s
+    ease-in-out infinite;
+}</code></pre>
+    </div>
+    <div class="code-window flow-css">
+      <div class="window-head"><i></i><i></i><i></i></div>
+      <pre><code><em>.sky-flow::before</em> {
+  background-image:
+    radial-gradient(3px 90px at 0px 180px,
+      #3cff78, #0000),
+    radial-gradient(3px 90px at 220px 180px,
+      #3cff78, #0000),
+    radial-gradient(3px 90px at 60px 48px,
+      #32d8ff, #0000),
+    radial-gradient(3px 90px at 280px 48px,
+      #32d8ff, #0000);
+  filter:
+    drop-shadow(0 0 2px #3cff78)
+    drop-shadow(0 0 6px #32d8ff);
+  animation:
+    skyDrift 18s linear infinite;
+}</code></pre>
+    </div>
+    <div class="code-window extra-css">
+      <div class="window-head"><i></i><i></i><i></i></div>
+      <pre><code><em>@keyframes skyDrift</em> {
+  from { transform: translateY(-20%); }
+  to   { transform: translateY(20%); }
+}
+
+<em>@keyframes starTwinkle</em> {
+  0%, 100% { opacity: .45; }
+  50%      { opacity: 1; }
+}</code></pre>
+    </div>
+  </section>
+
+  <footer>
+    <strong>THANKS FOR WATCHING</strong>
+    <span>FOLLOW FOR MORE CSS MAGIC</span>
+    <button id="subscribe" type="button"><b>▶</b> SUBSCRIBE</button>
+  </footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
